@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Waste Segregation Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>♻️ AI Waste Segregation Assistant</h1>
+    <p>AI for Sustainability | SDG 12 – Responsible Consumption & Production</p>
+</header>
+
+<section class="sdg-banner">
+    🌍 Supporting UN Sustainable Development Goals
+</section>
+
+<div class="container">
+
+    <!-- INPUT CARD -->
+    <div class="card input-card">
+        <h2>🔍 Analyze Waste Item (Text / Voice)</h2>
+
+        <div class="input-row">
+            <input type="text" id="wasteInput" onkeyup="showSuggestions()" placeholder="Try: plastic bottle, cotton cloth">
+            <button onclick="classifyWaste()">Analyze</button>
+            <button class="mic-btn" onclick="startVoice()">🎤</button>
+        </div>
+
+        <ul id="suggestionBox" class="suggestions"></ul>
+        <p class="hint">AI corrects spelling + predicts waste items</p>
+    </div>
+
+    <!-- RESULT -->
+    <div id="result" class="result-card"></div>
+
+    <!-- AI REASONING -->
+    <div id="aiReasoning" class="card reasoning-card"></div>
+
+    <!-- AI SUGGESTIONS -->
+    <div id="aiSuggestion" class="card suggestion-card"></div>
+
+    <!-- IMAGE ANALYSIS -->
+    <div class="card image-card">
+        <h2>🖼️ Image-Based Waste Recognition (Concept Demo)</h2>
+
+        <input type="file" id="imageInput" accept="image/*" onchange="analyzeImage()">
+        <p class="hint">Upload a photo of plastic, cloth, food waste, battery, etc.</p>
+
+        <div id="imageResult"></div>
+    </div>
+
+    <!-- INFO CARD -->
+    <div class="card info-card">
+        <h2>🌱 Project Impact</h2>
+        <p>This AI system improves waste segregation accuracy, reduces landfill usage, and increases sustainability awareness.</p>
+
+        <h3>🤖 Responsible AI Principles</h3>
+        <ul>
+            <li>✔ No personal or sensitive data</li>
+            <li>✔ Transparent explainable logic</li>
+            <li>✔ Inclusive (handles spelling & speech)</li>
+            <li>✔ Environment-first recommendations</li>
+        </ul>
+    </div>
+
+</div>
+
+<footer>
+    <p>
+        Designed & Developed by <b>Kalimisetty Sujitha</b><br>
+        1M1B – IBM SkillsBuild | AI for Sustainability Virtual Internship
+    </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

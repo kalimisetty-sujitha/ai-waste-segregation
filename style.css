@@ -1,0 +1,122 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: linear-gradient(135deg, #e0f7fa, #e8f5e9);
+}
+
+/* Header */
+header {
+    background: linear-gradient(90deg, #0f2027, #203a43, #2c5364);
+    color: white;
+    padding: 35px;
+    text-align: center;
+}
+
+.sdg-banner {
+    background: #ffd166;
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+}
+
+/* Cards */
+.card {
+    background: #fff;
+    width: 75%;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.input-row {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+input[type="text"] {
+    padding: 12px;
+    width: 70%;
+    border-radius: 10px;
+    border: 1px solid #bbb;
+    font-size: 16px;
+}
+
+button {
+    padding: 12px 25px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background: linear-gradient(90deg, #43cea2, #185a9d);
+    color: white;
+    font-weight: bold;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.mic-btn {
+    background: #ff6f00;
+}
+
+.hint {
+    color: #555;
+}
+
+/* Suggestions */
+.suggestions {
+    list-style: none;
+    background: white;
+    width: 70%;
+    margin: 10px auto;
+    padding: 0;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.suggestions li {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+}
+
+.suggestions li:hover {
+    background: #e3f2fd;
+}
+
+/* Result cards */
+.result-card {
+    width: 75%;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 18px;
+    text-align: center;
+    font-size: 18px;
+}
+
+.green { background: #d9fadd; }
+.blue  { background: #d8eafe; }
+.red   { background: #ffd8d8; }
+
+.reasoning-card {
+    background: #f1f8e9;
+    border-left: 6px solid #7cb342;
+}
+
+.suggestion-card {
+    background: #e3f2fd;
+    border-left: 6px solid #42a5f5;
+}
+
+.image-card input {
+    padding: 10px;
+}
+
+footer {
+    background: #0f2027;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
